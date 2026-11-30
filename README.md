@@ -29,6 +29,7 @@ claude-skills-marketplace/
 │   ├── skills/
 │   │   ├── feature-planning/         # Feature planning skill
 │   │   ├── git-pushing/              # Git automation skill
+│   │   ├── prove-it/                 # Verify-before-done skill
 │   │   ├── review-implementing/      # Code review skill
 │   │   └── test-fixing/              # Test fixing skill
 │   └── README.md
@@ -214,6 +215,16 @@ Systematically identify and fix failing tests using smart error grouping strateg
 - "Fix the failing tests"
 - "Make the test suite green"
 - "Tests are broken after my refactor"
+
+#### `prove-it`
+Verify work before claiming it is done: name the claim, run the smallest real check that could prove it wrong, show the evidence, and state what was checked and what was not.
+
+**Activates when:** Work is about to be reported as done, fixed or passing; before committing or opening a PR; user asks "is it done?" or "did you actually test it?"
+
+**Example usage:**
+- "Is it done?"
+- "Did you actually test it?"
+- "Ship it"
 
 ---
 
