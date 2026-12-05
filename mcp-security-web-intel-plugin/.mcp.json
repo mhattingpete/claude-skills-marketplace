@@ -1,0 +1,44 @@
+{
+  "mcpServers": {
+    "ats-career-jobs-mcp": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?actors=salmon_chaparral/ats-career-jobs-mcp"
+    },
+    "domain-contact-tech-enricher": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?actors=salmon_chaparral/domain-contact-tech-enricher"
+    },
+    "shopify-store-intel": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?actors=salmon_chaparral/shopify-store-intel"
+    },
+    "seo-llms-auditor": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?actors=salmon_chaparral/seo-llms-auditor"
+    },
+    "mobile-app-store-intel": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?actors=salmon_chaparral/mobile-app-store-intel"
+    },
+    "news-rss-article-mcp": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?actors=salmon_chaparral/news-rss-article-mcp"
+    },
+    "prediction-markets-mcp": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?actors=salmon_chaparral/prediction-markets-mcp"
+    },
+    "sec-edgar-filings-mcp": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?actors=salmon_chaparral/sec-edgar-filings-mcp"
+    },
+    "substack-podcast-intel": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?actors=salmon_chaparral/substack-podcast-intel"
+    },
+    "extension-plugin-intel": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?actors=salmon_chaparral/extension-plugin-intel"
+    }
+  }
+}
