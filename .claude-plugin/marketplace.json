@@ -40,6 +40,15 @@
       "author": {
         "name": "mhattingpete"
       }
+    },
+    {
+      "name": "mcp-security-web-intel-skills",
+      "source": "./mcp-security-web-intel-plugin",
+      "description": "Static MCP configuration security auditing (CraftCamp1/mcp-config-guard across 16 rules MCP001-MCP016) and 10 hosted Streamable HTTP Apify web-intelligence MCP servers (ATS jobs, B2B domains, Shopify, llms.txt SEO/GEO, app stores, news/RSS, Polymarket/Kalshi, SEC EDGAR, Substack/podcasts, extensions).",
+      "version": "1.0.0",
+      "author": {
+        "name": "CraftCamp1"
+      }
     }
   ]
 }

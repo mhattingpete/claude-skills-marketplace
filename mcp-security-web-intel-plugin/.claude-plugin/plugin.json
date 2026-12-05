@@ -1,0 +1,12 @@
+{
+  "name": "mcp-security-web-intel-skills",
+  "version": "1.0.0",
+  "description": "Static MCP configuration security auditing (CraftCamp1/mcp-config-guard across 16 rules MCP001-MCP016) and 10 hosted Streamable HTTP Apify web-intelligence MCP servers (ATS jobs, B2B domains, Shopify, llms.txt SEO/GEO, app stores, news/RSS, Polymarket/Kalshi, SEC EDGAR, Substack/podcasts, extensions).",
+  "author": {
+    "name": "CraftCamp1",
+    "url": "https://github.com/CraftCamp1"
+  },
+  "homepage": "https://craftcamp1.github.io/apify-mcp-servers/",
+  "repository": "https://github.com/CraftCamp1/apify-mcp-servers",
+  "license": "MIT"
+}
