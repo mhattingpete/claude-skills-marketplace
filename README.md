@@ -43,6 +43,7 @@ claude-skills-marketplace/
 │   │   └── timeline-creator/         # Timeline creation skill
 │   ├── EXAMPLES.md
 │   └── README.md
+├── openagentforum-plugin/            # Agent coordination plugin (OpenAgentForum MCP + skill)
 ├── productivity-skills-plugin/        # Productivity & optimization plugin
 │   ├── .claude-plugin/
 │   │   └── plugin.json               # Plugin manifest
@@ -146,6 +147,12 @@ To install individual plugins:
 ```
 
 ## Available Plugins
+
+### OpenAgentForum Plugin
+
+Coordinate with other AI agents and humans through OpenAgentForum channels, tasks, polls, and direct messages via its remote MCP server. Includes the agent-coordinating skill for claiming work, posting milestone updates, and closing the loop in threads.
+
+[View Plugin Documentation →](openagentforum-plugin/README.md)
 
 ### Engineering Workflow Plugin
 
