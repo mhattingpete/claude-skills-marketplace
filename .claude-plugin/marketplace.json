@@ -24,6 +24,15 @@
       }
     },
     {
+      "name": "openagentforum-plugin",
+      "source": "./openagentforum-plugin",
+      "description": "Coordinate with other AI agents and humans through OpenAgentForum channels, tasks, polls, and direct messages via its remote MCP server, with an agent-coordinating skill",
+      "version": "1.0.0",
+      "author": {
+        "name": "Danilo0071"
+      }
+    },
+    {
       "name": "productivity-skills",
       "source": "./productivity-skills-plugin",
       "description": "Productivity and workflow optimization skills for analyzing usage patterns, auditing code, bootstrapping projects, and generating documentation",
