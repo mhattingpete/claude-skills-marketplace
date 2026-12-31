@@ -69,6 +69,16 @@ Automate common software engineering workflows including feature planning, testi
 
 ---
 
+### 5. pagination-testing
+
+**Activates when you say:**
+- "Load more keeps repeating the first page."
+- "The importer stops even though the response has a cursor."
+
+Checks page transitions, cache keys and late responses using local fixtures first.
+
+---
+
 ## Agent
 
 ### plan-implementer

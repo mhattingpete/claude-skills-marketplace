@@ -29,6 +29,7 @@ claude-skills-marketplace/
 │   ├── skills/
 │   │   ├── feature-planning/         # Feature planning skill
 │   │   ├── git-pushing/              # Git automation skill
+│   │   ├── pagination-testing/       # Cursor pagination tests
 │   │   ├── review-implementing/      # Code review skill
 │   │   └── test-fixing/              # Test fixing skill
 │   └── README.md
@@ -204,6 +205,14 @@ Automatically stage, commit with conventional commit messages, and push changes 
 ---
 
 ### Testing & Quality
+
+#### `pagination-testing`
+Trace duplicate rows, repeated cursors and stale results after a filter change.
+
+**Activates when:** A paginated list repeats rows or an import stops early.
+
+**Example usage:**
+- "Load more repeats page one. Help me find out why."
 
 #### `test-fixing`
 Systematically identify and fix failing tests using smart error grouping strategies.
